@@ -181,6 +181,7 @@ Workflows behind the "Tests" videos (solo hard tests and versus matchups), one f
 | MOSS-Image Base vs SFT: Is the Fine-Tune Really Better? | `workflows/tests-moss-image-base-vs-sft/` | moss-base, moss: workflows from this Tests video. |
 | pi-H3 reference to video: 12 swap tests | `workflows/tests-pi-h3-reference-swap-12-tests/` | Z-Image Turbo, qwen-edit-2511, pi-h3-ref: workflows from this Tests video. |
 | Sketch to Anime with FLUX 3 Klein Edit: 15 Hard Tests | `workflows/tests-sketch-to-anime-klein-15-hard-tests/` | FLUX 3 Image Klein: workflows from this Tests video. |
+| SenseNova U1.6: 30 Hard Tests | `workflows/tests-sensenova-u1-6-30-hard-tests/` | sensenova-u16: workflows from this Tests video. |
 
 ## Related notes
 
